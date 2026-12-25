@@ -1,6 +1,6 @@
 # Cardiovascular Risk Prediction Using Machine Learning
 
-MSc Business Analytics research project, Dublin Business School (January 2026).
+MSc Business Analytics research project.
 
 This project compares five machine learning models for identifying people with heart disease from health survey data, then uses SHAP to explain which factors drive the predictions.
 
@@ -68,9 +68,10 @@ Python, Google Colab, scikit-learn, imbalanced-learn, XGBoost, LightGBM, TensorF
 
 ## Files
 
-- [`cardiovascular-risk-prediction.ipynb`](cardiovascular-risk-prediction.ipynb): full code, charts and results
-- `BRFSS_Surveydata_2023.zip`: the prepared dataset (CSV) used in the notebook
-- BRFSS 2023 codebook: the CDC's description of each survey variable
+- [`cardiovascular-risk-prediction_Code.ipynb`](cardiovascular-risk-prediction_Code.ipynb): full code, charts and results
+- [`BRFSS_Surveydata_2023.zip`](BRFSS_Surveydata_2023.zip): the prepared dataset (CSV) used in the notebook
+- `BRFSS_Codebook_2023`: the CDC's description of each survey variable (download it and open it in a browser)
+- [`Column_with_descriptions.zip`](Column_with_descriptions.zip): the selected columns and what they mean
 
 ## Data source
 
